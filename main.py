@@ -1,7 +1,6 @@
 import sys
 d=sys.stdin.read().splitlines();data=d
-idx=1
-out=[]
+idx=1;out=[]
 for _ in range(int(data[0])):
  R,C=map(int,data[idx].split());idx+=1
  g=data[idx:idx+R];idx+=R
